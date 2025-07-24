@@ -44,6 +44,16 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,java,html,css,git,docker,php,bootstrap,mysql,vscode,github,linux&perline=14" />
   </a>
+</p> <br>
+
+<!-- activity note -->
+<p align="center">
+  🔒 Most of my contributions are in private repositories.  
+  However, I have two public projects worth checking out:
+  <br>
+  📌 A <strong>reservation system</strong> built with <strong>PHP</strong> and <strong>MySQL</strong>  
+  <br>
+  📌 A <strong>sales system</strong> developed using <strong>ASP.NET</strong> and <strong>Entity Framework</strong>
 </p>
 
 <!-- Connect with me -->
@@ -62,15 +72,6 @@
   <img align="center" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="email" height="50" width="50" />
 </a>
 </p>
-
-
-<!--profile visit count-->
-<div align="center">
-  
-[![](https://visitcount.itsvg.in/api?id=1010nishant&icon=3&color=6)](https://visitcount.itsvg.in)
-  
-</div>
-
 
 <!--horizontal divider(gradiant)-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
