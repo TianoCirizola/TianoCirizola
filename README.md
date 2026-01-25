@@ -42,7 +42,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,java,html,css,git,docker,php,bootstrap,mysql,vscode,github,linux&perline=14" />
+    <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,java,html,css,git,docker,php,mysql,vscode,rider,github,linux,postman,angular&perline=16" />
   </a>
 </p> <br>
 
